@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Masaje Sensitivo y Acompañamiento en Querétaro | Asmodeus</title>
+    <meta name="description" content="Bienestar y desconexión en Querétaro. Masaje sensitivo a domicilio, citas y acompañante de eventos QRO con calidez, presencia y discreción absoluta.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Masaje Sensitivo y Acompañamiento en Querétaro | Asmodeus">
+    <meta property="og:description" content="Bienestar y desconexión en Querétaro. Masaje sensitivo a domicilio, citas y acompañante de eventos QRO con calidez, presencia y discreción absoluta.">
+    <meta property="og:type" content="website">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --bg-dark:#14100e;
+            --bg-darker:#1c1613;
+            --gold:#c9a35c;
+            --cream:#f3e9dc;
+            --burgundy:#5e203d;
+            --text-light:#f5f5f5;
+            --text-muted:#c0b8b1;
+            --transition:0.4s ease;
+        }
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{
+            font-family:'Inter',sans-serif;
+            background:linear-gradient(135deg,var(--bg-dark),var(--bg-darker));
+            color:var(--text-light);
+            line-height:1.6;
+            overflow-x:hidden;
+        }
+        a{color:var(--gold);text-decoration:none;transition:color var(--transition);}
+        a:hover{color:var(--cream);}
+        h1,h2,h3{font-family:'Playfair Display',serif; margin-bottom:1rem;}
+        h1{font-size:2.5rem;line-height:1.2;}
+        h2{font-size:1.75rem; font-weight:400; color:var(--gold);}
+        .container{width:90%;max-width:1200px;margin:auto;padding:2rem 0;}
+        .fixed-header{
+            position:fixed;top:0;left:0;width:100%;background:rgba(20,16,14,0.9);
+            display:flex;justify-content:space-between;align-items:center;
+            padding:0.8rem 5%;z-index:1000;
+        }
+        .fixed-header .logo{font-size:1.2rem;font-weight:600;color:var(--gold);}
+        .nav-links{display:none;}
+        .nav-links a{margin:0 0.8rem;font-weight:500;}
+        .cta-btn{
+            background:var(--gold);color:var(--bg-dark);padding:0.6rem 1.2rem;
+            border:none;border-radius:4px;font-weight:600;cursor:pointer;
+            transition:background var(--transition);
+        }
+        .cta-btn:hover{background:var(--cream);}
+        .hero{
+            min-height:100vh;display:flex;flex-direction:column;justify-content:center;
+            align-items:center;text-align:center;padding:0 5%;
+            background:radial-gradient(circle at top left,rgba(255,255,255,0.05),transparent),
+                        radial-gradient(circle at bottom right,rgba(255,255,255,0.07),transparent);
+        }
+        .hero h1{font-size:2.8rem;color:var(--gold);}
+        .hero h2{font-size:1.8rem;margin-top:0.5rem;color:var(--cream);}
+        .hero .cta{margin-top:2rem;}
+        .hero .info{margin-top:1.5rem;font-size:0.9rem;color:var(--text-muted);}
+        section{padding:4rem 0;position:relative;}
+        .section-title{font-size:2rem;margin-bottom:1.5rem;text-align:center;color:var(--gold);}
+        .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;}
+        .card{
+            background:rgba(255,255,255,0.04);
+            border:1px solid rgba(255,255,255,0.08);
+            border-radius:8px;padding:1.5rem;
+            backdrop-filter:blur(4px);
+            opacity:0;transform:translateY(30px);transition:opacity var(--transition),transform var(--transition);
+        }
+        .card.visible{opacity:1;transform:none;}
+        .badge{
+            display:inline-block;background:var(--burgundy);color:#fff;padding:0.2rem 0.5rem;
+            font-size:0.75rem;border-radius:3px;margin-top:0.5rem;
+        }
+        .list{list-style:none;padding-left:0;}
+        .list li{margin-bottom:0.8rem;padding-left:1rem;position:relative;}
+        .list li::before{
+            content:"•";position:absolute;left:0;color:var(--gold);
+        }
+        .footer{
+            background:var(--bg-darker);text-align:center;padding:2rem 0;font-size:0.9rem;color:var(--text-muted);
+        }
+        .footer .slogans{margin-top:0.5rem;animation:rotate 12s linear infinite;}
+        @keyframes rotate{
+            0%{opacity:0;transform:translateY(20px);}
+            10%{opacity:1;transform:none;}
+            30%{opacity:1;transform:none;}
+            40%{opacity:0;transform:translateY(-20px);}
+            100%{opacity:0;}
+        }
+        .whatsapp-float{
+            position:fixed;bottom:20px;right:20px;background:#25D366;
+            width:56px;height:56px;border-radius:50%;display:flex;justify-content:center;align-items:center;
+            box-shadow:0 2px 8px rgba(0,0,0,0.3);z-index:1000;
+        }
+        .whatsapp-float svg{fill:#fff;width:28px;height:28px;}
+        .monogram{
+            font-family:'Playfair Display',serif;font-size:4rem;color:var(--gold);
+            position:absolute;top:10px;left:10px;opacity:0.08;
+        }
+        @media(min-width:768px){
+            .nav-links{display:flex;}
+            .nav-toggle{display:none;}
+        }
+        .fade-in{opacity:0;transform:translateY(20px);transition:opacity var(--transition),transform var(--transition);}
+        .fade-in.visible{opacity:1;transform:none;}
+    </style>
+</head>
+<body>
+    <!-- Fixed Header -->
+    <header class="fixed-header">
+        <div class="logo">ASMODEUS</div>
+        <nav class="nav-links">
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#experiencias">Experiencias</a>
+            <a href="#logistica">Reservas</a>
+            <a href="#discrecion">Discreción</a>
+        </nav>
+        <!-- REEMPLAZA 527203041457 por tu número con lada país, ej. 524421234567 -->
+        <a href="https://wa.me/527203041457?text=Hola%20Asmodeus%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n%20sobre%20sesiones%20y%20disponibilidad" target="_blank" class="cta-btn">WhatsApp</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="monogram">A</div>
+        <p style="letter-spacing:.35em;text-transform:uppercase;font-size:.8rem;color:var(--gold);margin-bottom:1.2rem;">Presencia que protege, calidez que reconecta</p>
+        <h1>El arte de la presencia: calma, sofisticación y desconexión a tu medida.</h1>
+        <h2>Masaje sensitivo, acompañamiento social y bienestar integral en Querétaro: una pausa exclusiva para reconectar con tus sentidos.</h2>
+        <div class="cta">
+            <a href="https://wa.me/527203041457?text=Hola%20Asmodeus%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n%20sobre%20sesiones%20y%20disponibilidad" target="_blank" class="cta-btn">Agenda tu sesión por WhatsApp</a>
+        </div>
+        <div class="info">Querétaro · A domicilio y hotel · Discreción total</div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre-mi" class="fade-in">
+        <div class="container">
+            <h2 class="section-title">Sobre mí</h2>
+            <p>Soy Asmodeus. A mis 35 años, concibo el bienestar no como una rutina mecánica, sino como un refugio indispensable frente al ritmo acelerado del día a día. Con una estatura de 1.80 m, complexión robusta de perfil protector, barba cuidada, lentes y piel tatuada, ofrezco una presencia masculina sólida, madura y envolvente. Creo firmemente en el poder del trato humano, la empatía genuina y la conversación inteligente, construyendo desde el primer instante un ambiente seguro y libre de juicios.</p>
+            <p>Mi enfoque combina la caballerosidad clásica con una sensibilidad serena y atenta a tus necesidades. Cada encuentro se desenvuelve a un ritmo pausado, donde la pulcritud, el respeto mutuo y la discreción absoluta son los pilares fundamentales. Mi objetivo es brindarte una experiencia completa y reconfortante, convirtiéndome en el aliado ideal para compartir un momento de descanso o un compromiso social.</p>
+            <ul class="list">
+                <li>35 años</li>
+                <li>1.80 m</li>
+                <li>Complexión robusta</li>
+                <li>Tatuado</li>
+                <li>Barba y lentes</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Experiencias y Paquetes -->
+    <section id="experiencias" class="fade-in">
+        <div class="container">
+            <h2 class="section-title">Experiencias y Paquetes</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Sesión Reset / Conexión</h3>
+                    <p><strong>Duración:</strong> 60 min</p>
+                    <p>Sesión íntima de ritmo pausado enfocada en aliviar tensiones y propiciar una conexión profunda cuerpo a cuerpo.</p>
+                    <p><strong>Tarifa:</strong> $1,000 MXN <span class="badge">Lanzamiento $800</span></p>
+                </div>
+                <div class="card">
+                    <h3>Masaje + Apapacho</h3>
+                    <p><strong>Duración:</strong> 90 min</p>
+                    <p>Masaje sensitivo y relajante combinado con un abrazo prolongado y afectuoso, diseñado para renovar energía y confort.</p>
+                    <p><strong>Tarifa:</strong> $1,200 MXN</p>
+                </div>
+                <div class="card">
+                    <h3>Café / Cita de Novios</h3>
+                    <p><strong>Duración:</strong> 2 hrs</p>
+                    <p>Acompañamiento con dinámica de pareja; ideal para compartir una buena charla, café o cena con trato caballeroso.</p>
+                    <p><strong>Tarifa:</strong> $1,000 – $1,200 MXN</p>
+                </div>
+                <div class="card">
+                    <h3>Tarde de Desconexión</h3>
+                    <p><strong>Duración:</strong> 4 hrs</p>
+                    <p>Experiencia completa que integra juego de roles sensorial, descanso prolongado, escucha activa y desconexión total.</p>
+                    <p><strong>Tarifa:</strong> $2,000 – $2,500 MXN</p>
+                </div>
+                <div class="card">
+                    <h3>Día Completo / Evento</h3>
+                    <p><strong>Duración:</strong> 6 a 8 hrs</p>
+                    <p>Acompañamiento para eventos sociales, compromisos o una jornada entera de presencia protectora y elegante (requiere anticipo).</p>
+                    <p><strong>Tarifa:</strong> $3,500 – $4,500 MXN</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Logística y Reservas -->
+    <section id="logistica" class="fade-in">
+        <div class="container">
+            <h2 class="section-title">Logística y Reservas</h2>
+            <ul class="list">
+                <li><strong>Modalidad de atención:</strong> servicios disponibles a domicilio particular y hoteles dentro de Querétaro. En sesiones en hotel, el costo del hospedaje corre por cuenta del cliente.</li>
+                <li><strong>Próximamente:</strong> espacio privado propio, acondicionado con estricta reserva y confort.</li>
+                <li><strong>Anticipación:</strong> se sugiere agendar con tiempo previo para garantizar disponibilidad de agenda.</li>
+                <li><strong>Traslados y coberturas:</strong> las visitas a zonas lejanas o traslados especiales requieren un anticipo para confirmar la cita.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Política de discreción -->
+    <section id="discrecion" class="fade-in">
+        <div class="container">
+            <h2 class="section-title">Política de discreción</h2>
+            <ul class="list">
+                <li><strong>Privacidad garantizada:</strong> tus datos, conversaciones y reservas se gestionan bajo confidencialidad rigurosa.</li>
+                <li><strong>Autenticidad visual:</strong> fotografías corporales 100% reales. La reserva del rostro se mantiene por estricta protección de la privacidad personal y profesional.</li>
+                <li><strong>Respeto e higiene:</strong> la pulcritud impecable y el respeto mutuo son condiciones indispensables para el inicio y desarrollo de cada sesión.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="fade-in" style="text-align:center;">
+        <div class="container">
+            <p style="font-size:1.2rem;margin-bottom:1.5rem;">Regálate el tiempo, la calidez y el descanso que mereces en un entorno de absoluta confianza.</p>
+            <a href="https://wa.me/527203041457?text=Hola%20Asmodeus%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n%20sobre%20sesiones%20y%20disponibilidad" target="_blank" class="cta-btn" style="display:inline-block;padding:1rem 2rem;font-size:1.05rem;">Agenda tu sesión por WhatsApp</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div>ASMODEUS · Querétaro</div>
+        <div class="slogans">Presencia que protege, calidez que reconecta.</div>
+        <div style="margin-top:.4rem;">El lujo de la calma y la complicidad en Querétaro.</div>
+        <div style="margin-top:.4rem;">Sofisticación, tacto y compañía sin prisas.</div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/527203041457?text=Hola%20Asmodeus%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n%20sobre%20sesiones%20y%20disponibilidad" target="_blank" class="whatsapp-float" aria-label="Agenda tu sesión por WhatsApp">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.4L4 29l7.9-1.8c1.3.7 2.7 1 4.1 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.3 0-2.6-.3-3.7-1l-.3-.2-2.8.7.7-2.7-.2-.3c-.8-1.2-1.2-2.6-1.2-4C8.5 12.4 11.9 9 16 9s7.5 3.4 7.5 7.5-3.4 8.2-7.5 8.2zm4.1-5.6c-.2-.1-1.3-.7-1.5-.7-.2-.1-.4-.1-.6.1-.2.2-.6.7-.7.9-.1.2-.3.2-.5.1-2.1-1-3.4-2.2-4.6-4-.3-.5.3-.5.8-1.6 0-.2 0-.4-.1-.5-.1-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9 1.1 2.2 2.5 3.9 4.7 5.2 1.7 1 2.3 1.1 3.1 1 .5-.1 1.3-.5 1.5-1 .2-.5.2-.9.1-1 0-.1-.2-.2-.4-.3z"/></svg>
+    </a>
+
+    <script>
+        const io = new IntersectionObserver(entries => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.fade-in, .card').forEach(el => io.observe(el));
+    </script>
+</body>
+</html>
